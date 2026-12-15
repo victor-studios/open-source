@@ -9,8 +9,6 @@ One switch for whether a Next.js App Router site may be indexed, and a test that
 
 [GitHub](https://github.com/victor-studios/next-indexing-kit) · TypeScript · Next.js 14, 15 and 16 (App Router) · Node 20.12 or newer · no runtime dependencies · MIT · version 0.1.0
 
-<NotOnNpm name="next-indexing-kit" repo="next-indexing-kit" />
-
 A site tells search engines what to index in at least five places: the robots meta tag on every page, the `X-Robots-Tag` header, `robots.txt`, the sitemap, and `llms.txt`. Before launch they must all say "no". After launch they must all say "yes", except for the pages that are not ready. next-indexing-kit puts all five behind one boolean:
 
 | | `indexable: false` | `indexable: true` |
@@ -25,27 +23,11 @@ A test helper walks every `page.tsx`, resolves each page's robots value the way 
 
 ## Install
 
-The package is not on npm yet. Until it is, install it straight from GitHub. It builds itself on install:
-
 ```sh
-npm install github:victor-studios/next-indexing-kit
+npm install next-indexing-kit
 ```
 
-Or build it from a clone and install the folder:
-
-```sh
-git clone https://github.com/victor-studios/next-indexing-kit.git
-cd next-indexing-kit
-npm ci
-npm run build
-
-# then, in your own project
-npm install /path/to/next-indexing-kit
-```
-
-If you would rather install a file, run `npm pack` in the clone after building and install the `.tgz` it produces.
-
-
+To build from source instead, clone [the repository](https://github.com/victor-studios/next-indexing-kit), run `npm ci && npm run build`, and install the folder with `npm install /path/to/next-indexing-kit`.
 
 ### Next.js versions
 

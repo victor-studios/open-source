@@ -35,5 +35,5 @@ Ten repositories, each with its own README and licence. The three marked **Focus
 <ProjectCards filter="all" />
 
 ::: info Release status
-None of these packages is on npm or another registry yet. Each page says how to use the code from GitHub until a release is published.
+safe-redirect-check (`@victor-studios/safe-redirect-check`), parse-price (`@victor-studios/parse-price`) and next-indexing-kit (`next-indexing-kit`) are on npm. The other packages are not on npm or another registry yet; each of their pages says how to use the code from GitHub.
 :::
