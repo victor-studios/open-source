@@ -11,7 +11,7 @@ hero:
       link: /packages/
     - theme: alt
       text: All repositories on GitHub
-      link: https://github.com/victor-studios?q=&type=public
+      link: https://github.com/victor-studios?tab=repositories&type=source
 
 features:
   - title: safe-redirect-check
