@@ -9,8 +9,6 @@ An SSRF-safe `fetch` that refuses private addresses at every redirect hop, and a
 
 [GitHub](https://github.com/victor-studios/safe-redirect-check) · TypeScript · Node 20.18.1 or newer · Apache-2.0 · version 0.1.0
 
-<NotOnNpm name="safe-redirect-check" repo="safe-redirect-check" />
-
 It contains two tools for servers that fetch URLs they did not write:
 
 1. **An SSRF-safe `fetch`** that refuses to reach private, loopback, link-local or otherwise non-public addresses, at the first request and at every redirect hop. The check runs on the DNS answers the socket actually connects to, so a hostname cannot resolve to something else between the check and the connection.
@@ -20,32 +18,16 @@ It is built on [undici](https://github.com/nodejs/undici), its only runtime depe
 
 ## Install
 
-The package is not on npm yet. Until it is, install it straight from GitHub. It builds itself on install:
-
 ```sh
-npm install github:victor-studios/safe-redirect-check
+npm install @victor-studios/safe-redirect-check
 ```
 
-Or build it from a clone and install the folder:
-
-```sh
-git clone https://github.com/victor-studios/safe-redirect-check.git
-cd safe-redirect-check
-npm ci
-npm run build
-
-# then, in your own project
-npm install /path/to/safe-redirect-check
-```
-
-If you would rather install a file, run `npm pack` in the clone after building and install the `.tgz` it produces.
-
-
+To build from source instead, clone [the repository](https://github.com/victor-studios/safe-redirect-check), run `npm ci && npm run build`, and install the folder with `npm install /path/to/safe-redirect-check`.
 
 ## Quick start: fetch a user-supplied URL
 
 ```ts
-import { safeFetch, SsrfError } from "safe-redirect-check/fetch";
+import { safeFetch, SsrfError } from "@victor-studios/safe-redirect-check/fetch";
 
 try {
   const response = await safeFetch(userSuppliedUrl);
@@ -75,7 +57,7 @@ await safeFetch("https://public.example/r");                 // ...if it redirec
 ## Quick start: audit a redirect chain
 
 ```ts
-import { auditRedirects } from "safe-redirect-check/audit";
+import { auditRedirects } from "@victor-studios/safe-redirect-check/audit";
 
 const audit = await auditRedirects("https://go.network.example/click?id=123", {
   expectedDomains: ["shop.example"],
@@ -112,7 +94,7 @@ Each `Hop` has `url`, `host`, `status`, `location`, `affiliateHost`, `trackingPa
 ### Example: a nightly link check
 
 ```ts
-import { auditRedirects } from "safe-redirect-check";
+import { auditRedirects } from "@victor-studios/safe-redirect-check";
 
 const links = [
   { id: 1, url: "https://go.network.example/click?id=123", domains: ["shop.example"] },

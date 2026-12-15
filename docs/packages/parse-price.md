@@ -9,8 +9,6 @@ Turn `"1.234,56 €"`, `"CHF 1'234.50"` or `"₹1,23,456"` into a number and a c
 
 [GitHub](https://github.com/victor-studios/parse-price) · TypeScript · ESM and CommonJS · Node 18 or newer · zero dependencies · MIT · version 0.1.0
 
-<NotOnNpm name="@victor-studios/parse-price" repo="parse-price" />
-
 - Understands comma and dot decimals, dot, comma, space and apostrophe grouping, Indian lakh grouping, non-Latin digits (Arabic, Persian, Devanagari, Bengali, Thai, fullwidth and more) and the invisible characters `Intl.NumberFormat` puts in its output.
 - Returns the ISO 4217 code where it can be told, the symbol as written, and whether the symbol was ambiguous (`$`, `¥`, `kr`).
 - Handles negative amounts: `-$5`, `$-5`, `−5,00 €`, `–$5`, `5.00-`, `($5.00)`. A hyphen or en dash with a space on each side after a word (`Total - $25`, `10 - 20`) is a separator, not a minus.
@@ -18,26 +16,11 @@ Turn `"1.234,56 €"`, `"CHF 1'234.50"` or `"₹1,23,456"` into a number and a c
 
 ## Install
 
-The package is not on npm yet. Until it is, install it straight from GitHub. It builds itself on install:
-
 ```sh
-npm install github:victor-studios/parse-price
+npm install @victor-studios/parse-price
 ```
 
-Or build it from a clone and install the folder:
-
-```sh
-git clone https://github.com/victor-studios/parse-price.git
-cd parse-price
-npm ci
-npm run build
-
-# then, in your own project
-npm install /path/to/parse-price
-```
-
-If you would rather install a file, run `npm pack` in the clone after building and install the `.tgz` it produces. The package name, `@victor-studios/parse-price`, is the same before and after it is published, so your imports will not change.
-
+To build from source instead, clone [the repository](https://github.com/victor-studios/parse-price), run `npm ci && npm run build`, and install the folder with `npm install /path/to/parse-price`.
 
 ## Quick start
 

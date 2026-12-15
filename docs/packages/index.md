@@ -14,11 +14,11 @@ These three have full guides: install, quick start, API reference and limits.
 
 ## Release status
 
-| Project | Planned package | Status |
+| Project | Package | Status |
 | --- | --- | --- |
-| safe-redirect-check | `safe-redirect-check` | Not yet on npm; install from GitHub for now |
-| parse-price | `@victor-studios/parse-price` | Not yet on npm; install from GitHub for now |
-| next-indexing-kit | `next-indexing-kit` | Not yet on npm; install from GitHub for now |
+| safe-redirect-check | `@victor-studios/safe-redirect-check` | On npm |
+| parse-price | `@victor-studios/parse-price` | On npm |
+| next-indexing-kit | `next-indexing-kit` | On npm |
 | affiliate-stand-down | `@victor-studios/affiliate-stand-down` | Not yet on npm |
 | coupon-field-finder | none | Private preview, not intended for npm yet |
 | honest-lint | `@victor-studios/honest-lint` | Not yet on npm; usable as a GitHub Action (`@v0`) |
