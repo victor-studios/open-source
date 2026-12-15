@@ -20,7 +20,13 @@ It is built on [undici](https://github.com/nodejs/undici), its only runtime depe
 
 ## Install
 
-The package is not on npm yet. Until it is, build it from the repository and install the folder:
+The package is not on npm yet. Until it is, install it straight from GitHub. It builds itself on install:
+
+```sh
+npm install github:victor-studios/safe-redirect-check
+```
+
+Or build it from a clone and install the folder:
 
 ```sh
 git clone https://github.com/victor-studios/safe-redirect-check.git
@@ -34,16 +40,12 @@ npm install /path/to/safe-redirect-check
 
 If you would rather install a file, run `npm pack` in the clone after building and install the `.tgz` it produces.
 
-::: tip Import name
-Installed this way, the package keeps the name in its `package.json`, `@victor-studios/safe-redirect-check`, so the examples below import from that. The planned npm name is `safe-redirect-check`; when it is published under that name, the import path changes to match.
-:::
 
-`npm install github:victor-studios/safe-redirect-check` does not work yet: the built files are not committed, so the install has nothing to import.
 
 ## Quick start: fetch a user-supplied URL
 
 ```ts
-import { safeFetch, SsrfError } from "@victor-studios/safe-redirect-check/fetch";
+import { safeFetch, SsrfError } from "safe-redirect-check/fetch";
 
 try {
   const response = await safeFetch(userSuppliedUrl);
@@ -73,7 +75,7 @@ await safeFetch("https://public.example/r");                 // ...if it redirec
 ## Quick start: audit a redirect chain
 
 ```ts
-import { auditRedirects } from "@victor-studios/safe-redirect-check/audit";
+import { auditRedirects } from "safe-redirect-check/audit";
 
 const audit = await auditRedirects("https://go.network.example/click?id=123", {
   expectedDomains: ["shop.example"],
@@ -110,7 +112,7 @@ Each `Hop` has `url`, `host`, `status`, `location`, `affiliateHost`, `trackingPa
 ### Example: a nightly link check
 
 ```ts
-import { auditRedirects } from "@victor-studios/safe-redirect-check";
+import { auditRedirects } from "safe-redirect-check";
 
 const links = [
   { id: 1, url: "https://go.network.example/click?id=123", domains: ["shop.example"] },

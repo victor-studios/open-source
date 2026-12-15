@@ -25,7 +25,13 @@ A test helper walks every `page.tsx`, resolves each page's robots value the way 
 
 ## Install
 
-The package is not on npm yet. Until it is, build it from the repository and install the folder:
+The package is not on npm yet. Until it is, install it straight from GitHub. It builds itself on install:
+
+```sh
+npm install github:victor-studios/next-indexing-kit
+```
+
+Or build it from a clone and install the folder:
 
 ```sh
 git clone https://github.com/victor-studios/next-indexing-kit.git
@@ -39,11 +45,7 @@ npm install /path/to/next-indexing-kit
 
 If you would rather install a file, run `npm pack` in the clone after building and install the `.tgz` it produces.
 
-::: tip Import name
-Installed this way, the package keeps the name in its `package.json`, `@victor-studios/next-indexing-kit`, so the examples below import from that. The planned npm name is `next-indexing-kit`; when it is published under that name, the import path changes to match.
-:::
 
-`npm install github:victor-studios/next-indexing-kit` does not work yet: the built files are not committed, so the install has nothing to import.
 
 ### Next.js versions
 
@@ -61,7 +63,7 @@ A complete app with every file below is in [`examples/basic`](https://github.com
 
 ```ts
 // lib/indexing.ts
-import { createIndexing } from "@victor-studios/next-indexing-kit";
+import { createIndexing } from "next-indexing-kit";
 
 export const SITE_INDEXABLE = false; // flip on launch day
 
@@ -174,7 +176,7 @@ export function GET() {
 ```ts
 // tests/indexing.test.ts
 import path from "node:path";
-import { describeIndexingLock } from "@victor-studios/next-indexing-kit/vitest";
+import { describeIndexingLock } from "next-indexing-kit/vitest";
 import { GET as llmsTxt } from "../app/llms.txt/route";
 import robots from "../app/robots";
 import { GET as sitemapIndex } from "../app/sitemap.xml/route";

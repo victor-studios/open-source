@@ -18,7 +18,13 @@ Turn `"1.234,56 €"`, `"CHF 1'234.50"` or `"₹1,23,456"` into a number and a c
 
 ## Install
 
-The package is not on npm yet. Until it is, build it from the repository and install the folder:
+The package is not on npm yet. Until it is, install it straight from GitHub. It builds itself on install:
+
+```sh
+npm install github:victor-studios/parse-price
+```
+
+Or build it from a clone and install the folder:
 
 ```sh
 git clone https://github.com/victor-studios/parse-price.git
@@ -32,7 +38,6 @@ npm install /path/to/parse-price
 
 If you would rather install a file, run `npm pack` in the clone after building and install the `.tgz` it produces. The package name, `@victor-studios/parse-price`, is the same before and after it is published, so your imports will not change.
 
-`npm install github:victor-studios/parse-price` does not work yet: the built files are not committed, so the install has nothing to import.
 
 ## Quick start
 
