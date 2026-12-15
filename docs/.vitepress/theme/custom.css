@@ -1,0 +1,31 @@
+/* Victor Studios palette: orange #ff6a00, ink #0b0c10, cream #f7f0dc, indigo #2a1b72 */
+:root {
+  --vp-c-brand-1: #c74f00;
+  --vp-c-brand-2: #e35d00;
+  --vp-c-brand-3: #ff6a00;
+  --vp-c-brand-soft: rgba(255, 106, 0, 0.12);
+  --vp-home-hero-name-color: transparent;
+  --vp-home-hero-name-background: linear-gradient(120deg, #ff6a00 10%, #f472b6 55%, #a855f7 100%);
+  --vp-button-brand-bg: #c74f00;
+  --vp-button-brand-hover-bg: #e35d00;
+  --vp-button-brand-active-bg: #a84300;
+}
+
+.dark {
+  --vp-c-bg: #0e0f14;
+  --vp-c-bg-alt: #0b0c10;
+  --vp-c-bg-soft: #13141b;
+  --vp-c-brand-1: #ff8a3d;
+  --vp-c-brand-2: #ff6a00;
+  --vp-c-brand-3: #e35d00;
+  --vp-c-brand-soft: rgba(255, 106, 0, 0.16);
+  --vp-button-brand-text: #0b0c10;
+  --vp-button-brand-bg: #ff6a00;
+  --vp-button-brand-hover-bg: #ff8a3d;
+  --vp-button-brand-active-bg: #e35d00;
+}
+
+.VPHome .vp-doc {
+  max-width: 1152px;
+  margin: 0 auto;
+}
