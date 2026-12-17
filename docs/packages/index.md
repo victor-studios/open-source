@@ -24,5 +24,6 @@ These three have full guides: install, quick start, API reference and limits.
 | honest-lint | `@victor-studios/honest-lint` | Not yet on npm; usable as a GitHub Action (`@v0`) |
 | indexnow-action | `@victor-studios/indexnow-action` | Not yet on npm; usable as a GitHub Action (`@v0`) |
 | launch-directories | `@victor-studios/launch-directories` | Not yet on npm; the CSV and lists are in the repository |
+| safe-fetch-mcp | `@victor-studios/safe-fetch-mcp` | Not yet on npm; build from GitHub |
 | safe-ui-blocks | `@victor-studios/safe-ui-blocks`, `safe_ui_blocks` | Not yet on npm or pub.dev |
 | site-door | `@victor-studios/site-door` and others | Not yet on any registry |

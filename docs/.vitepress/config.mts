@@ -63,6 +63,7 @@ export default defineConfig({
           { text: "honest-lint", link: "/packages/honest-lint" },
           { text: "indexnow-action", link: "/packages/indexnow-action" },
           { text: "launch-directories", link: "/packages/launch-directories" },
+          { text: "safe-fetch-mcp", link: "/packages/safe-fetch-mcp" },
           { text: "safe-ui-blocks", link: "/packages/safe-ui-blocks" },
           { text: "site-door", link: "/packages/site-door" },
         ],
