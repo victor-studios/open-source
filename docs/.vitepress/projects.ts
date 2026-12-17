@@ -68,6 +68,13 @@ export const projects: Project[] = [
     licence: "MIT code, CC BY 4.0 data",
   },
   {
+    name: "safe-fetch-mcp",
+    summary:
+      "An MCP fetch server that refuses private, loopback and cloud metadata addresses at every redirect hop, with the same fetch tool as the reference server.",
+    languages: "TypeScript",
+    licence: "Apache-2.0",
+  },
+  {
     name: "safe-ui-blocks",
     summary:
       "A closed, size-limited set of UI blocks that a language model may send as JSON and an app may draw without trusting it.",
