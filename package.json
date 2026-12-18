@@ -2,6 +2,10 @@
   "name": "victor-studios-open-source-docs",
   "private": true,
   "description": "Documentation for Victor Studios open-source packages",
+  "author": {
+    "name": "Salman Ali (Victor)",
+    "url": "https://vstd.si/salman-ali"
+  },
   "license": "MIT",
   "type": "module",
   "scripts": {
